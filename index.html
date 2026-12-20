@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>우주 고양이 택배 대모험 — AI로 하루 1스텝 게임 만들기</title>
-<meta name="description" content="AI로 하루 1스텝씩 게임을 만드는 시리즈. Day 2: 우주 고양이 택배 대모험 — 캐릭터 화면 이동·조작 구현. 웹에서 바로 플레이하고 HTML 파일로 다운로드하세요.">
+<meta name="description" content="AI로 하루 1스텝씩 게임을 만드는 시리즈. Day 3: 우주 고양이 택배 대모험 — 황금 별 수집 & 운석 충돌 구현. 웹에서 바로 플레이하고 HTML 파일로 다운로드하세요.">
 <meta property="og:title" content="우주 고양이 택배 대모험 — AI로 하루 1스텝 게임 만들기">
-<meta property="og:description" content="Day 2: 캐릭터 화면 이동·조작 구현. 웹에서 바로 플레이 & HTML 다운로드">
+<meta property="og:description" content="Day 3: 황금 별 수집 & 운석 충돌 구현. 웹에서 바로 플레이 & HTML 다운로드">
 <meta property="og:image" content="https://thejmh.github.io/spacecatdelivery/assets/bg.jpg">
 <meta property="og:type" content="website">
 <style>
@@ -116,7 +116,7 @@
     color: var(--muted);
   }
   .note strong { color: var(--text); }
-  .day1 { opacity: 0.92; }
+  .prev { opacity: 0.92; }
   ul.info { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
   ul.info li { margin: 3px 0; }
   footer {
@@ -135,21 +135,35 @@
   <p class="lead">AI와 함께 하루에 한 스텝씩 게임을 완성해 가는 HTML5 Canvas(9:16 세로형) 게임 시리즈입니다. 브라우저에서 바로 플레이하고, HTML 파일 하나로 저장해 오프라인에서도 실행할 수 있어요.</p>
 
   <section class="card">
-    <span class="day">DAY 2 · 최신 버전</span>
+    <span class="day">DAY 3 · 최신 버전</span>
+    <h2>황금 별 수집 &amp; 운석 충돌 구현</h2>
+    <p>황금 별을 먹으면 점수가 오르고, 연속으로 먹으면 콤보가 쌓여요. 날아오는 운석을 피하세요! 부딪히면 화면이 흔들리고 하트가 줄어들며, 하트 3개를 다 잃으면 게임 오버됩니다.</p>
+    <div class="actions">
+      <a class="btn primary" href="day3.html">▶ Day 3 바로 플레이</a>
+      <a class="btn" href="day3.html" download="space-cat-delivery-day3.html">⬇ HTML 다운로드</a>
+      <a class="btn ghost" href="https://raw.githubusercontent.com/thejmh/spacecatdelivery/main/day3.html">GitHub 원본(raw)</a>
+    </div>
+    <p class="note"><strong>조작법</strong> — PC: 방향키 / WASD · 모바일: 화면을 터치한 채 드래그 · 다운로드한 <code>day3.html</code>은 PC·모바일 브라우저에서 바로 열면 됩니다.</p>
+    <ul class="info">
+      <li>Day 3 유튜브 쇼츠: <code>dive do</code> 채널에 곧 공개</li>
+    </ul>
+  </section>
+
+  <section class="card prev">
+    <span class="day">DAY 2</span>
     <h2>캐릭터 화면 이동·조작 구현</h2>
     <p>우주 고양이를 방향키·WASD 또는 터치 드래그(가상 조이스틱)로 부드럽게 움직여 보세요. 가만히 두면 1초 뒤 자동 데모가 시작되고, 조작하면 즉시 수동 모드로 바뀝니다.</p>
     <div class="actions">
-      <a class="btn primary" href="day2.html">▶ Day 2 바로 플레이</a>
-      <a class="btn" href="day2.html" download="space-cat-delivery-day2.html">⬇ HTML 다운로드</a>
+      <a class="btn" href="day2.html">▶ Day 2 바로 플레이</a>
+      <a class="btn ghost" href="day2.html" download="space-cat-delivery-day2.html">⬇ HTML 다운로드</a>
       <a class="btn ghost" href="https://raw.githubusercontent.com/thejmh/spacecatdelivery/main/day2.html">GitHub 원본(raw)</a>
     </div>
-    <p class="note"><strong>조작법</strong> — PC: 방향키 / WASD · 모바일: 화면을 터치한 채 드래그 · 다운로드한 <code>day2.html</code>은 PC·모바일 브라우저에서 바로 열면 됩니다.</p>
     <ul class="info">
       <li>Day 2 유튜브 쇼츠: <a href="https://youtube.com/shorts/4clUhjbmFY8" style="color: var(--cyan);">https://youtube.com/shorts/4clUhjbmFY8</a></li>
     </ul>
   </section>
 
-  <section class="card day1">
+  <section class="card prev">
     <span class="day">DAY 1</span>
     <h2>기획 · 캐릭터 시안</h2>
     <p>‘우주 고양이 택배 대모험’의 세계관과 캐릭터(우주 고양이·택배 상자) 시안을 잡은 첫 스텝입니다. (Day 1은 영상으로 공개)</p>

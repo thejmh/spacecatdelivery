@@ -6,16 +6,18 @@
 
 ## ▶ 바로 플레이
 
-- **Day 2 (최신)**: <https://thejmh.github.io/spacecatdelivery/day2.html>
+- **Day 3 (최신)**: <https://thejmh.github.io/spacecatdelivery/day3.html>
+- **Day 2**: <https://thejmh.github.io/spacecatdelivery/day2.html>
 - **랜딩 페이지**: <https://thejmh.github.io/spacecatdelivery/>
-- **HTML 파일 다운로드**: <https://raw.githubusercontent.com/thejmh/spacecatdelivery/main/day2.html>
-  (받은 `day2.html` 파일을 PC·모바일 브라우저로 열면 바로 실행됩니다.)
+- **HTML 파일 다운로드** (Day 3): <https://raw.githubusercontent.com/thejmh/spacecatdelivery/main/day3.html>
+  (받은 `day3.html` 파일을 PC·모바일 브라우저로 열면 바로 실행됩니다.)
 
-### 조작법 (Day 2)
+### 조작법 (Day 3)
 - **PC**: 방향키(`← ↑ ↓ →`) 또는 `W A S D`
 - **모바일**: 화면을 터치한 채 드래그 (가상 조이스틱)
-- 가만히 두면 1초 뒤 자동 데모가 시작되고, 조작하면 즉시 수동 모드로 전환됩니다.
-- `day2.html?demo=1` 로 열면 처음부터 자동 데모로 시작합니다.
+- 황금 별(+10)·보너스 택배 상자(+30)를 모으고, 운석을 피하세요. 부딪히면 하트가 1개 줄어요 (하트 3개).
+- 연속으로 별을 먹으면 콤보가 쌓이고, 가만히 두면 1초 뒤 자동 데모가 시작됩니다.
+- `day3.html?demo=1` 로 열면 처음부터 자동 데모로 시작합니다.
 
 ## 🎬 유튜브 쇼츠 시리즈
 
@@ -23,6 +25,7 @@
 | --- | --- | --- |
 | Day 1 | 기획 · 캐릭터 시안 | <https://youtube.com/shorts/OuYMeCOrw-I> |
 | Day 2 | 캐릭터 화면 이동·조작 구현 | <https://youtube.com/shorts/4clUhjbmFY8> |
+| Day 3 | 황금 별 수집 & 운석 충돌 | (유튜브 `dive do` 채널에 곧 공개) |
 
 ## 📅 진행 현황
 
@@ -30,12 +33,14 @@
 | --- | --- | --- |
 | Day 1 | 기획·캐릭터 시안 (영상으로 공개) | — |
 | Day 2 | 캐릭터 화면 이동·조작 (키보드·터치 조이스틱, 관성 이동, 자동 데모, 별·네온 도형 배경) | [`day2.html`](day2.html) |
+| Day 3 | 황금 별·보너스 상자 수집, 콤보, 운석 충돌·하트·게임 오버·재시작, 효과음 | [`day3.html`](day3.html) |
 
 ## 📁 구성
 
 ```
 index.html      # 버전 목록 랜딩 페이지
 day2.html       # Day 2 게임 (단일 HTML, 이미지 내장 — 외부 의존성 없음)
+day3.html       # Day 3 게임 (단일 HTML, 이미지 내장 — 외부 의존성 없음)
 assets/bg.jpg   # 대표 배경 이미지 (OG 이미지 · 배경용)
 README.md
 ```
