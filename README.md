@@ -28,7 +28,7 @@
 | Day 1 | 기획 · 캐릭터 시안 | <https://youtube.com/shorts/OuYMeCOrw-I> |
 | Day 2 | 캐릭터 화면 이동·조작 구현 | <https://youtube.com/shorts/4clUhjbmFY8> |
 | Day 3 | 황금 별 수집 & 운석 충돌 | <https://youtube.com/shorts/g-L05pC9lCQ> |
-| Day 4 | 최고 점수 저장 & 난이도 상승 | dive do 채널에 곧 공개 |
+| Day 4 | 최고 점수 저장 & 난이도 상승 | <https://youtube.com/shorts/6saA7AVi4us> |
 
 ## 📅 진행 현황
 
