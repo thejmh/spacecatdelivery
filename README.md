@@ -31,7 +31,7 @@
 | Day 2 | 캐릭터 화면 이동·조작 구현 | <https://youtube.com/shorts/4clUhjbmFY8> |
 | Day 3 | 황금 별 수집 & 운석 충돌 | <https://youtube.com/shorts/g-L05pC9lCQ> |
 | Day 4 | 최고 점수 저장 & 난이도 상승 | <https://youtube.com/shorts/6saA7AVi4us> |
-| Day 5 | FINAL — 완성 & 플레이 테스트 | dive do 채널에 곧 공개 |
+| Day 5 | FINAL — 완성 & 플레이 테스트 | <https://youtube.com/shorts/Zfa2n6fJYhc> |
 
 ## 📅 진행 현황
 
